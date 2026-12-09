@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="佛光普照祈福卡">
+  <circle cx="48" cy="48" r="46" fill="#8b2a1c" />
+  <circle cx="48" cy="48" r="40" fill="none" stroke="#f1d8a6" stroke-opacity=".55" stroke-width="1.5" />
+  <g fill="none" stroke="#f3dba9" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M48 27c-10 12-13 22 0 34 13-12 10-22 0-34Z" />
+    <path d="M45 59C30 52 23 44 24 34c12 4 20 11 24 25" />
+    <path d="M51 59c15-7 22-15 21-25-12 4-20 11-24 25" />
+    <path d="M29 64c11 6 27 6 38 0M35 70c8 4 18 4 26 0" />
+  </g>
+  <circle cx="48" cy="58" r="2.5" fill="#f3dba9" />
+</svg>

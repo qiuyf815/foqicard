@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="故亡親友祈福卡">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#f2e6ce"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff7d5" stop-opacity=".96"/><stop offset="1" stop-color="#f4d99a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="620" rx="34" fill="url(#paper)"/>
+  <rect x="21" y="21" width="858" height="578" rx="26" fill="none" stroke="#b58b4c" stroke-width="3"/>
+  <rect x="34" y="34" width="832" height="552" rx="20" fill="none" stroke="#d7bb82" stroke-width="1.5"/>
+  <circle cx="450" cy="250" r="190" fill="url(#glow)"/>
+  <g fill="none" stroke="#a57b3f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 168c-65 69-76 129 0 197 76-68 65-128 0-197Z" fill="#fff7e5"/>
+    <path d="M433 356c-93-34-138-89-133-153 79 24 125 69 147 151" fill="#faefda"/>
+    <path d="M467 356c93-34 138-89 133-153-79 24-125 69-147 151" fill="#faefda"/>
+    <path d="M355 375c59 34 131 34 190 0M386 402c40 22 88 22 128 0"/>
+  </g>
+  <path d="M437 332h26l20 56h-66z" fill="#a84b31" stroke="#84402d" stroke-width="4"/>
+  <path d="M450 273c-25 27-22 45 0 65 22-20 25-38 0-65Z" fill="#f6c86d"/>
+  <text x="450" y="490" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="43" letter-spacing="8" fill="#5d4028">故亡親友祈福卡</text>
+  <text x="450" y="540" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="21" letter-spacing="5" fill="#9a7849">一念追思・善願迴向</text>
+</svg>

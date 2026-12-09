@@ -1,0 +1,98 @@
+@media screen {
+  .portal-app .card-account-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .portal-app .card-account-actions button {
+    min-height: 54px;
+    font-size: 18px;
+    white-space: normal;
+  }
+  .portal-app .card-account-caption {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #5f5146;
+    margin: 12px 0;
+  }
+  .portal-app .card-account-message {
+    font-size: 18px;
+    line-height: 1.8;
+    background: #edf4e9;
+    color: #2f542f;
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .portal-app .card-library-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    color: #7a2e24;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .card-account-dialog {
+    max-height: 90vh;
+    max-height: 90dvh;
+    overflow-y: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #382b24;
+    background: #fffaf2;
+  }
+  .card-account-dialog h2 {
+    font-size: 24px;
+    line-height: 1.5;
+  }
+  .card-account-dialog p {
+    font-size: 18px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+  .card-account-dialog .card-account-consent p {
+    margin: 0 0 14px;
+  }
+  .card-account-dialog button.primary-button,
+  .card-account-dialog button.secondary-button {
+    font-size: 18px;
+    min-height: 54px;
+    white-space: normal;
+  }
+  .card-account-dialog .card-account-error {
+    background: #fff0ed;
+    padding: 12px;
+    border-radius: 8px;
+    color: #8c241b;
+  }
+  .card-account-dialog button:focus-visible {
+    outline: 3px solid #9d4b32;
+    outline-offset: 3px;
+  }
+  @media (max-width: 540px) {
+    .portal-app .card-account-actions {
+      grid-template-columns: 1fr;
+    }
+    .card-account-dialog {
+      width: calc(100vw - 24px);
+      padding: 20px;
+    }
+    .card-account-dialog [class*="flex-col-reverse"] {
+      gap: 10px;
+    }
+    .card-account-dialog button.primary-button,
+    .card-account-dialog button.secondary-button {
+      width: 100%;
+    }
+  }
+}
+@media print {
+  .card-account-actions,
+  .card-account-caption,
+  .card-account-message,
+  .card-library-link {
+    display: none !important;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "佛光普照祈福卡線上申請" },
+    { "path": "/portal", "title": "佛光普照祈福卡線上申請" },
+    { "path": "/portal/my-cards", "title": "我的卡片" },
+    { "path": "/portal/card/:id", "title": "祈福卡申請規則" },
+    { "path": "/portal/apply/:id", "title": "祈福卡申請表單" },
+    { "path": "/portal/success/:applicationNo", "title": "祈福卡申請受理結果" },
+    { "path": "/admin/login", "title": "管理員登入" },
+    { "path": "/admin", "title": "祈福卡管理後台" }
+  ]
+}
