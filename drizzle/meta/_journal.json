@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1788785580464,
+      "tag": "0000_initial_users",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1794632387713,
+      "tag": "0001_add_prayer_card_applications",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1794633418855,
+      "tag": "0002_add_practice_multiselect_and_application_lunar_date",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1794639587601,
+      "tag": "0003_add_prayer_admin_sessions",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1794785290315,
+      "tag": "0004_add_prayer_user_card_collections",
+      "breakpoints": true
+    }
+  ]
+}
