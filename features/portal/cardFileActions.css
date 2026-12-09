@@ -1,0 +1,73 @@
+.portal-app .card-file-caption,
+.portal-app .card-file-feedback {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #65512d;
+  overflow-wrap: anywhere;
+}
+.card-file-dialog {
+  width: min(720px, calc(100vw - 24px));
+  max-width: 720px;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  background: #fffdf8;
+  color: #493821;
+}
+.card-file-dialog p {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.125rem;
+}
+.card-file-dialog h2,
+.card-file-dialog [data-slot="dialog-title"] {
+  font-size: 1.375rem;
+}
+.card-file-dialog [data-slot="dialog-description"] {
+  font-size: 1.125rem;
+}
+.card-file-dialog .primary-button,
+.card-file-dialog .secondary-button {
+  min-height: 52px;
+  font-size: 1.125rem;
+  white-space: normal;
+}
+.card-file-dialog .card-file-feedback {
+  padding: 12px;
+  background: #f7eddc;
+  border-radius: 8px;
+}
+.card-file-dialog .card-file-warning {
+  color: #76501e;
+  padding: 12px;
+  border: 1px solid #dbc7a4;
+  border-radius: 8px;
+}
+.card-file-save-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-touch-callout: default;
+  touch-action: auto;
+}
+@media (max-width: 540px) {
+  .card-file-dialog [data-slot="dialog-footer"] {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .card-file-dialog .primary-button,
+  .card-file-dialog .secondary-button {
+    width: 100%;
+  }
+}
+@media print {
+  .card-file-dialog,
+  .card-file-caption,
+  .card-file-feedback {
+    display: none !important;
+  }
+}

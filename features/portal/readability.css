@@ -1,0 +1,162 @@
+/* Screen-only, portal-scoped readability. Do not resize template overlays or print output. */
+@media screen {
+  html:has(.portal-app), body:has(.portal-app) { min-width: 0; }
+  .portal-app {
+    --portal-body-size: 1.125rem;
+    --portal-small-size: 1rem;
+    font-size: var(--portal-body-size);
+    line-height: 1.75;
+  }
+
+  .portal-app :is(h1, h2, h3, p, dt, dd, legend) { overflow-wrap: anywhere; }
+  .portal-app :is(.brand-wording, .hero-copy, .process-step > div, .privacy-panel > div:last-child, .rule-heading h2, .daily-rule > div, .daily-practice-card > div, .fixed-recipient span, .fixed-dedication span) { min-width: 0; }
+  .portal-app .portal-header-inner { min-height: 80px; flex-wrap: wrap; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+  .portal-app .brand-wording { flex-direction: column; align-items: flex-start; gap: 0; line-height: 1.5; }
+  .portal-app .brand-wording strong { font-size: 1.25rem; letter-spacing: .06em; }
+  .portal-app .brand-wording small { font-size: var(--portal-small-size); color: #fff1d9; }
+  .portal-app .portal-admin-entry { min-height: 44px; font-size: var(--portal-small-size); line-height: 1.5; }
+  .portal-app .portal-footer { font-size: var(--portal-small-size); color: #655c4d; letter-spacing: .06em; flex-wrap: wrap; text-align: center; }
+  .portal-app .page-stack { gap: 24px; }
+  .portal-app .eyebrow { font-size: var(--portal-small-size); line-height: 1.6; letter-spacing: .08em; color: #796032; }
+  .portal-app .hero-copy .eyebrow { color: #ffe4ad; }
+  .portal-app .hero-copy h1 { font-size: 2rem; line-height: 1.6; letter-spacing: .025em; }
+  .portal-app .hero-copy p { font-size: var(--portal-body-size); line-height: 1.8; color: #fff5e4; }
+  .portal-app .hero-button { min-height: 52px; padding: 12px 16px; font-size: var(--portal-body-size); line-height: 1.6; }
+  .portal-app .hero-caption { position: relative; right: auto; bottom: auto; margin-top: 20px; font-size: var(--portal-small-size); color: #ffefd0; letter-spacing: .08em; }
+  .portal-app .intro-strip > div { padding: 16px; align-items: flex-start; }
+  .portal-app .intro-strip strong { font-size: var(--portal-body-size); }
+  .portal-app .intro-strip small { font-size: var(--portal-small-size); color: #655f54; }
+  .portal-app .intro-strip :is(strong, small) { overflow: visible; text-overflow: clip; white-space: normal; line-height: 1.7; }
+  .portal-app .section-title-row { gap: 12px; flex-wrap: wrap; }
+  .portal-app .section-title-row h2 { font-size: 1.625rem; line-height: 1.6; }
+  .portal-app :is(.section-count, .catalog-index) { font-size: var(--portal-small-size); color: #74664f; }
+  .portal-app .section-intro { font-size: var(--portal-body-size); line-height: 1.8; color: #5e584e; }
+  .portal-app .catalog-card { min-height: 200px; }
+  .portal-app .catalog-content { padding: 16px; gap: 6px; }
+  .portal-app .catalog-meta { gap: 8px; flex-wrap: wrap; }
+  .portal-app .period-badge { font-size: var(--portal-small-size); line-height: 1.6; padding: 4px 9px; white-space: normal; }
+  .portal-app .catalog-content h3 { font-size: 1.375rem; line-height: 1.6; }
+  .portal-app .catalog-content p { font-size: var(--portal-body-size); line-height: 1.75; color: #5e574c; }
+  .portal-app .catalog-content .catalog-availability { font-size: var(--portal-small-size); color: #775027; }
+  .portal-app .catalog-action { min-height: 44px; padding-top: 10px; font-size: var(--portal-small-size); line-height: 1.6; }
+  .portal-app .process-step { gap: 14px; padding: 18px 2px; }
+  .portal-app .process-step > span { width: 40px; height: 40px; flex-basis: 40px; font-size: var(--portal-small-size); }
+  .portal-app .process-step strong { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .process-step p { font-size: var(--portal-body-size); color: #625a4d; line-height: 1.8; }
+  .portal-app .privacy-panel h2 { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .privacy-panel p { font-size: var(--portal-body-size); color: #625747; line-height: 1.8; }
+
+  .portal-app .back-link { min-height: 44px; font-size: var(--portal-small-size); line-height: 1.6; color: #62594b; }
+  .portal-app :is(.detail-body h1, .form-heading h1, .success-page h1, .not-found-content h1) { font-size: 1.75rem; line-height: 1.6; }
+  .portal-app .detail-blessing { font-size: 1.25rem; line-height: 1.8; }
+  .portal-app .rule-heading { align-items: flex-start; }
+  .portal-app .rule-heading h2 { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .rule-number { width: 32px; height: 32px; flex-basis: 32px; font-size: var(--portal-small-size); }
+  .portal-app .merit-list li { padding: 14px 12px; gap: 12px; }
+  .portal-app .merit-list li > span { width: 28px; height: 28px; flex-basis: 28px; font-size: var(--portal-small-size); }
+  .portal-app .merit-list li p { font-size: var(--portal-body-size); line-height: 1.8; }
+  .portal-app :is(.daily-practice-card strong, .daily-rule strong) { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app :is(.daily-practice-card p, .daily-rule p, .dedication-panel > p) { font-size: var(--portal-body-size); line-height: 1.8; color: #625747; }
+  .portal-app .daily-practice-card small { font-size: var(--portal-small-size); line-height: 1.7; color: #6c5a39; }
+  .portal-app .notice { padding: 16px; gap: 12px; }
+  .portal-app .notice p { font-size: var(--portal-body-size); line-height: 1.8; color: #65512d; }
+  .portal-app .notice > svg { margin-top: 6px; }
+  .portal-app :is(.primary-button, .secondary-button) { min-height: 56px; padding: 14px 18px; font-size: var(--portal-body-size); line-height: 1.6; }
+  .portal-app :is(.primary-button, .secondary-button, .hero-button) > svg { flex-shrink: 0; }
+
+  .portal-app .step-marker { padding: 16px 8px; }
+  .portal-app .step-marker li { min-width: 0; gap: 8px; color: #6b6357; }
+  .portal-app .step-marker li > span { width: 36px; height: 36px; font-size: var(--portal-small-size); }
+  .portal-app .step-marker li:not(:last-child)::after { top: 18px; }
+  .portal-app .step-marker li small { font-size: var(--portal-small-size); line-height: 1.6; overflow-wrap: anywhere; }
+  .portal-app .form-heading > p { font-size: var(--portal-body-size); line-height: 1.8; color: #625b4e; }
+  .portal-app .form-section { padding: 22px 18px; gap: 18px; }
+  .portal-app .form-section-heading { gap: 12px; }
+  .portal-app .form-section-heading > span { width: 34px; height: 34px; flex-basis: 34px; font-size: var(--portal-small-size); }
+  .portal-app .form-section-heading h2 { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .form-section-heading p { font-size: var(--portal-small-size); line-height: 1.7; color: #625b4e; }
+  .portal-app :is(.form-field > span, .form-fieldset legend) { font-size: var(--portal-body-size); line-height: 1.7; }
+  .portal-app .form-field :is(input, textarea) { min-height: 54px; padding: 13px 14px; font-size: var(--portal-body-size); line-height: 1.7; }
+  .portal-app .form-field textarea { min-height: 120px; }
+  .portal-app .form-field :is(input, textarea)::placeholder { color: #70695e; opacity: 1; }
+  .portal-app :is(.field-help, .form-field > span small) { font-size: var(--portal-small-size); line-height: 1.7; color: #665e50; }
+  .portal-app .choice-card { min-height: 76px; padding: 16px; gap: 12px; }
+  .portal-app .choice-card > span:last-child { min-width: 0; }
+  .portal-app .choice-card strong { font-size: var(--portal-body-size); line-height: 1.6; }
+  .portal-app .choice-card small { font-size: var(--portal-small-size); color: #635b4d; line-height: 1.7; }
+  .portal-app .choice-mark { width: 24px; height: 24px; flex-basis: 24px; }
+  .portal-app .choice-card:focus-within { outline: 3px solid #9a7040; outline-offset: 3px; }
+  .portal-app .fixed-recipient { padding: 16px; align-items: flex-start; }
+  .portal-app .fixed-recipient strong { font-size: var(--portal-body-size); line-height: 1.7; }
+  .portal-app .fixed-recipient small { font-size: var(--portal-small-size); color: #655b49; line-height: 1.7; }
+  .portal-app .merit-options { gap: 12px; }
+  .portal-app .merit-option { min-height: 64px; padding: 14px 12px; gap: 12px; align-items: flex-start; }
+  .portal-app .merit-option-num { width: 28px; height: 28px; flex-basis: 28px; font-size: var(--portal-small-size); }
+  .portal-app .merit-option-text { min-width: 0; font-size: var(--portal-body-size); line-height: 1.8; overflow-wrap: anywhere; }
+  .portal-app .merit-option > .choice-mark { margin-top: 4px; }
+  .portal-app .fixed-dedication { padding: 16px; gap: 12px; }
+  .portal-app .fixed-dedication strong { font-size: var(--portal-small-size); line-height: 1.7; }
+  .portal-app .fixed-dedication small { font-size: var(--portal-body-size); color: #625a4b; line-height: 1.8; }
+  .portal-app .number-with-unit { flex-wrap: wrap; }
+  .portal-app .number-with-unit > span { font-size: var(--portal-body-size); }
+  .portal-app .number-with-unit input { width: min(160px, 100%); }
+  .portal-app .completed-month-card { padding: 18px; }
+  .portal-app .completed-month-card > p { font-size: var(--portal-body-size); line-height: 1.8; }
+  .portal-app .completed-month-card > small { font-size: var(--portal-small-size); color: #635a4c; line-height: 1.8; }
+  .portal-app .consent-section { padding: 18px 14px; }
+  .portal-app .consent-check { min-height: 52px; padding: 8px 0; gap: 12px; font-size: var(--portal-body-size); line-height: 1.8; }
+  .portal-app .consent-check > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+  .portal-app .check-box { width: 26px; height: 26px; flex-basis: 26px; margin-top: 4px; }
+  .portal-app .check-box svg { width: 18px; height: 18px; }
+  .portal-app .consent-section > p { margin-left: 0; font-size: var(--portal-small-size); line-height: 1.8; color: #665e50; }
+  .portal-app .prayer-privacy-notice h3 { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .prayer-privacy-notice dl { font-size: var(--portal-body-size); line-height: 1.8; }
+  .portal-app .prayer-privacy-notice dl > div { grid-template-columns: 130px minmax(0, 1fr); gap: 14px; }
+  .portal-app .form-error { font-size: var(--portal-body-size); line-height: 1.8; padding: 14px; }
+  .portal-app :is(.application-period-notice strong, .prayer-simulation-notice strong) { font-size: var(--portal-body-size); line-height: 1.7; }
+  .portal-app :is(.application-period-notice p, .prayer-simulation-notice p) { font-size: var(--portal-body-size); line-height: 1.8; }
+  .portal-app :is(.application-period-notice > div, .prayer-simulation-notice > div) { min-width: 0; }
+
+  .portal-app .review-card-top { padding: 16px; align-items: flex-start; }
+  .portal-app .review-card-top > div { min-width: 0; }
+  .portal-app .review-card-top h2 { font-size: 1.25rem; line-height: 1.6; }
+  .portal-app .review-list > div { font-size: var(--portal-body-size); line-height: 1.8; padding: 16px 0; }
+  .portal-app .review-list dt { flex-basis: 110px; color: #665e50; }
+  .portal-app .review-list dd { min-width: 0; line-height: 1.8; }
+  .portal-app :is(.success-lead, .not-found-content > p) { font-size: var(--portal-body-size); color: #625b4e; line-height: 1.8; }
+  .portal-app .application-receipt > span { font-size: var(--portal-body-size); color: #665d4d; }
+  .portal-app .application-receipt > strong { font-size: 1.375rem; letter-spacing: .025em; max-width: 100%; overflow-wrap: anywhere; }
+  .portal-app .application-receipt > div { font-size: var(--portal-small-size); line-height: 1.7; flex-wrap: wrap; }
+  .portal-app :is(.success-note p, .download-privacy-note) { font-size: var(--portal-small-size); color: #625c4e; line-height: 1.8; }
+  .portal-app :is(.success-note, .download-privacy-note) { align-items: flex-start; text-align: left; }
+}
+
+@media screen and (max-width: 679px) {
+  .portal-app .hero-emblem { display: none; }
+  .portal-app .hero-copy h1 { max-width: none; }
+  .portal-app .hero-panel { padding: 28px 20px; }
+  .portal-app .intro-strip { grid-template-columns: minmax(0, 1fr); }
+  .portal-app .intro-strip > div + div { border-left: 0; border-top: 1px solid #e5dccd; }
+  .portal-app .catalog-card { grid-template-columns: 92px minmax(0, 1fr); }
+  .portal-app .catalog-content { padding: 14px 12px; }
+  .portal-app .catalog-art { padding: 8px; }
+  .portal-app .catalog-art img { min-height: 0; height: auto; max-height: 170px; }
+  .portal-app :is(.choice-grid, .review-actions, .card-download-actions) { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .portal-app .review-list > div { display: block; }
+  .portal-app .review-list dd { margin-top: 5px; text-align: left; }
+  .portal-app .prayer-privacy-notice dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+
+@media screen and (max-width: 390px) {
+  .portal-app .portal-header-inner { padding-left: 12px; padding-right: 12px; gap: 10px; }
+  .portal-app .portal-main { padding-left: 12px; padding-right: 12px; }
+  .portal-app .catalog-card { grid-template-columns: 78px minmax(0, 1fr); }
+  .portal-app .catalog-content { padding-left: 10px; padding-right: 10px; }
+  .portal-app .catalog-content h3 { font-size: 1.25rem; }
+  .portal-app .form-section { padding-left: 14px; padding-right: 14px; }
+  .portal-app .form-section-heading > div { min-width: 0; }
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+  .portal-app :is(.catalog-card, .primary-button, .secondary-button, .hero-button, .portal-admin-entry) { transition: none; }
+}
