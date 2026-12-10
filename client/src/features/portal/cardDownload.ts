@@ -4,18 +4,18 @@ import { getRepentanceTemplateAsset, type RepentanceTemplateId } from "./repenta
 export const birthdayCardTemplates = [
   {
     id: "HB01-01",
-    url: "/manus-storage/HB01-01_ca1bd137.webp",
-    fallbackUrl: "/cards/birthday-templates/HB01-01.webp",
+    url: "/foqicard/cards/HB01-01_ca1bd137.webp",
+    fallbackUrl: "/foqicard/cards/birthday-templates/HB01-01.webp",
   },
   {
     id: "HB02-01",
-    url: "/manus-storage/HB02-01_691ab045.webp",
-    fallbackUrl: "/cards/birthday-templates/HB02-01.webp",
+    url: "/foqicard/cards/HB02-01_691ab045.webp",
+    fallbackUrl: "/foqicard/cards/birthday-templates/HB02-01.webp",
   },
   {
     id: "HB03-01",
-    url: "/manus-storage/HB03-01_c99e290c.webp",
-    fallbackUrl: "/cards/birthday-templates/HB03-01.webp",
+    url: "/foqicard/cards/HB03-01_c99e290c.webp",
+    fallbackUrl: "/foqicard/cards/birthday-templates/HB03-01.webp",
   },
 ] as const;
 
@@ -23,12 +23,12 @@ export type BirthdayCardTemplateId = (typeof birthdayCardTemplates)[number]["id"
 
 export const examCareerCardTemplates = {
   exam: {
-    url: "/manus-storage/exam-2026_b47dfa96.webp",
-    fallbackUrl: "/cards/prayer-templates/exam-2026.webp",
+    url: "/foqicard/cards/exam-2026_b47dfa96.webp",
+    fallbackUrl: "/foqicard/cards/prayer-templates/exam-2026.webp",
   },
   career: {
-    url: "/manus-storage/career-2026_2956b125.webp",
-    fallbackUrl: "/cards/prayer-templates/career-2026.webp",
+    url: "/foqicard/cards/career-2026_2956b125.webp",
+    fallbackUrl: "/foqicard/cards/prayer-templates/career-2026.webp",
   },
 } as const;
 
@@ -45,22 +45,22 @@ export function getExamCareerTemplateAsset(cardId: ExamCareerCardId) {
 export const deceasedCardTemplates = [
   {
     id: "amitabha",
-    url: "/manus-storage/deceased-amitabha_94a2f939.webp",
-    fallbackUrl: "/cards/deceased-templates/deceased-amitabha.webp",
+    url: "/foqicard/cards/deceased-amitabha_94a2f939.webp",
+    fallbackUrl: "/foqicard/cards/deceased-templates/deceased-amitabha.webp",
     nameColor: "#6b5c7b",
     nameField: { x: 96, y: 323, width: 254, height: 48 },
   },
   {
     id: "ksitigarbha",
-    url: "/manus-storage/deceased-ksitigarbha_8e5c570e.webp",
-    fallbackUrl: "/cards/deceased-templates/deceased-ksitigarbha.webp",
+    url: "/foqicard/cards/deceased-ksitigarbha_8e5c570e.webp",
+    fallbackUrl: "/foqicard/cards/deceased-templates/deceased-ksitigarbha.webp",
     nameColor: "#236678",
     nameField: { x: 70, y: 346, width: 254, height: 48 },
   },
   {
     id: "milefo",
-    url: "/manus-storage/deceased-milefo_bbb9c451.webp",
-    fallbackUrl: "/cards/deceased-templates/deceased-milefo.webp",
+    url: "/foqicard/cards/deceased-milefo_bbb9c451.webp",
+    fallbackUrl: "/foqicard/cards/deceased-templates/deceased-milefo.webp",
     nameColor: "#287149",
     nameField: { x: 64, y: 362, width: 252, height: 48 },
   },
@@ -124,16 +124,16 @@ type DedicatedTemplateAsset = {
 
 export const dedicatedTemplateCardAssets: Record<DedicatedTemplateCardId, DedicatedTemplateAsset> = {
   health: {
-    url: "/manus-storage/health-2026_67417ff9.webp",
-    fallbackUrl: "/cards/prayer-templates/health-2026.webp",
+    url: "/foqicard/cards/health-2026_67417ff9.webp",
+    fallbackUrl: "/foqicard/cards/prayer-templates/health-2026.webp",
     width: 4252,
     height: 2598,
     nameColor: "#293287",
     nameField: { x: 3069, y: 1874, width: 564, height: 196, orientation: "horizontal", maxFontSize: 128 },
   },
   "karmic-relief": {
-    url: "/manus-storage/karmic-relief-2026_c9355672.webp",
-    fallbackUrl: "/cards/prayer-templates/karmic-relief-2026.webp",
+    url: "/foqicard/cards/karmic-relief-2026_c9355672.webp",
+    fallbackUrl: "/foqicard/cards/prayer-templates/karmic-relief-2026.webp",
     width: 1413,
     height: 1020,
     nameColor: "#2a211d",
