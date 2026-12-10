@@ -16,7 +16,7 @@ export default function PortalShell({ children }: { children: ReactNode }) {
             aria-label="佛光普照祈福卡首頁"
           >
             <span className="brand-mark">
-              <img className="brand-lotus" src="/lotus-mark.svg" alt="" />
+              <img className="brand-lotus" src="/foqicard/lotus-mark.svg" alt="" />
             </span>
             <span className="brand-wording">
               <strong>佛光普照</strong>
