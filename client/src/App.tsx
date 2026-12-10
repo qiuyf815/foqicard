@@ -1,5 +1,5 @@
 import { lazy, Suspense } from "react";
-import { Route, Switch, useLocation } from "wouter";
+import { Route, Router, Switch, useLocation } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import PortalShell from "./features/portal/PortalShell";
@@ -84,7 +84,9 @@ function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider defaultTheme="light">
-        <PortalRoutes />
+        <Router base="/foqicard">
+          <PortalRoutes />
+        </Router>
       </ThemeProvider>
     </ErrorBoundary>
   );
