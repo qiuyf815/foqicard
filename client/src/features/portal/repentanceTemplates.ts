@@ -2,8 +2,8 @@ export const repentanceCardTemplates = [
   {
     id: "repentance",
     title: "懺悔",
-    url: "/manus-storage/repentance-2026_ee414a57.webp",
-    fallbackUrl: "/cards/repentance-templates/repentance-2026.webp",
+    url: "/foqicard/cards/repentance-2026_ee414a57.webp",
+    fallbackUrl: "/foqicard/cards/repentance-templates/repentance-2026.webp",
     width: 3508,
     height: 2480,
     nameColor: "#595959",
@@ -12,8 +12,8 @@ export const repentanceCardTemplates = [
   {
     id: "gratitude",
     title: "感恩",
-    url: "/manus-storage/gratitude-2026_ca07202f.webp",
-    fallbackUrl: "/cards/repentance-templates/gratitude-2026.webp",
+    url: "/foqicard/cards/gratitude-2026_ca07202f.webp",
+    fallbackUrl: "/foqicard/cards/repentance-templates/gratitude-2026.webp",
     width: 3508,
     height: 2480,
     nameColor: "#34533e",
@@ -22,8 +22,8 @@ export const repentanceCardTemplates = [
   {
     id: "vow",
     title: "發願",
-    url: "/manus-storage/vow-2026_c98bc56f.webp",
-    fallbackUrl: "/cards/repentance-templates/vow-2026.webp",
+    url: "/foqicard/cards/vow-2026_c98bc56f.webp",
+    fallbackUrl: "/foqicard/cards/repentance-templates/vow-2026.webp",
     width: 3508,
     height: 2480,
     nameColor: "#44136b",
